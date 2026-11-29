@@ -5,7 +5,7 @@
 **In plain words:** before financing, buying, certifying or buying the produce of a farm, banks, investors, carbon project developers and commodity traders need to know whether it has environmental, land-tenure or social problems. This project runs that check automatically for an entire portfolio: it crosses each property's map with 16 official criteria and returns a verdict with the reasoning explained and the documents to request.
 
 ## 🖥️ Interactive demo
-**[Open the dashboard →](https://ailtoncastro22.github.io/demos/due_diligence.html)** (interface in Portuguese): choose who will use the result (bank, trader, carbon project or land buyer), see the portfolio on the map and open each property's record, with the verdict, key points, the 16 checks and the legal basis. The record can be printed and the flags downloaded as CSV.
+**[Open the dashboard →](https://ailtoncastro22.github.io/demos/due_diligence.html?lang=en)** (in English, with a PT/EN switch): choose who will use the result (bank, trader, carbon project or land buyer), see the portfolio on the map and open each property's record, with the verdict, key points, the 16 checks and the legal basis. The record can be printed and the flags downloaded as CSV.
 
 To build it locally: `python src/painel_dd.py` creates [`outputs/painel_due_diligence.html`](outputs/painel_due_diligence.html).
 
@@ -115,4 +115,4 @@ python -m pytest -q                       # checks the 37 planted cases
 ## 🛠️ Technologies
 Python · GeoPandas · Shapely · rasterio · pandas · Matplotlib · Leaflet · Chart.js · Brazilian Forest Code · Rural Credit Manual · EUDR
 
-> The dashboard, maps and code are in Portuguese, the language of the original audience; this page summarizes the project in English.
+> The code and the static charts and maps are in Portuguese, the language of the original audience; the interactive demo can be switched to English, and this page summarizes the project in English.
