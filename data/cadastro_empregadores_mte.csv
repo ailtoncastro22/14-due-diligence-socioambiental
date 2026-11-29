@@ -1,0 +1,4 @@
+id,ano_acao_fiscal,uf,empregador,cpf_cnpj,estabelecimento,trabalhadores,cnae,inclusao
+101,2023,MT,Proprietário Fictício (lista),FIC-198738090,Fazenda fictícia,7,0151-2/01,2025-04-07
+102,2024,MT,Proprietário Fictício (lista),FIC-531490672,Fazenda fictícia,12,0151-2/01,2025-10-06
+103,2025,MT,Empresa Agropecuária Fictícia Ltda.,FIC-999000111,Fazenda fictícia,4,0115-6/00,2026-10-06

@@ -1,0 +1,6 @@
+termo,orgao,motivo,documento,data_embargo,desembargado,multas_pagas,projeto_recuperacao_protocolado,area_isolada
+TE-449003,IBAMA,uso econômico de área desmatada ilegalmente,FIC-628444831,2024-06-12,False,False,False,False
+TE-581711,ICMBio,dano em zona de amortecimento,FIC-431818982,2024-04-15,False,False,False,False
+TE-966811,SEMA-MT,desmatamento sem autorização estadual,FIC-264048334,2018-03-16,False,False,False,False
+TE-702295,IBAMA,uso econômico de área desmatada ilegalmente,FIC-472578739,2019-09-10,False,True,True,True
+TE-937634,IBAMA,uso econômico de área desmatada ilegalmente,FIC-952308454,2022-03-14,False,False,False,False
