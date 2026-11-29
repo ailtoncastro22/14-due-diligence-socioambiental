@@ -29,6 +29,8 @@ from matplotlib.patches import Patch
 import shapely
 from rasterio.features import rasterize
 
+import cartografia as carto
+
 logging.getLogger("pyogrio").setLevel(logging.WARNING)
 
 RAIZ = Path(__file__).resolve().parents[1]
@@ -376,18 +378,15 @@ def figuras(cart, res, band):
     for _, r in g.iterrows():
         p = r.geometry.representative_point()
         ax.annotate(r.id[-2:], (p.x, p.y), ha="center", va="center", fontsize=6.5, color=TINTA)
-    x0, x1 = ax.get_xlim()
-    y0, y1 = ax.get_ylim()
-    ax.annotate("N", xy=(x1 - 2500, y1 - 2500), xytext=(x1 - 2500, y1 - 7000), ha="center", fontsize=11, fontweight="bold",
-                arrowprops=dict(arrowstyle="-|>", color=TINTA, lw=1.6))
-    ax.plot([x0 + 2000, x0 + 12000], [y0 + 2000, y0 + 2000], color=TINTA, lw=3)
-    ax.text(x0 + 7000, y0 + 2800, "10 km", ha="center", fontsize=8, color=TINTA)
     ax.set_axis_off()
+    carto.barra_escala(ax, pos=(0.03, 0.03))
     leg = [Patch(color=c, alpha=.6, label=k) for k, c in COR_V.items()]
     leg += [Patch(facecolor="none", edgecolor=c, linestyle="--", label=n) for _, c, n in camadas]
     leg += [Patch(facecolor="none", edgecolor=TINTA, hatch="////", label="Embargo")]
     ax.legend(handles=leg, loc="upper left", bbox_to_anchor=(0, -.01), ncol=4, frameon=False, fontsize=8)
     ax.set_title("Carteira de 60 imóveis · perfil banco (crédito rural)", loc="left", fontsize=13, color=TINTA, fontweight="bold")
+    fig.canvas.draw()
+    carto.norte(fig, ax, 0.08)
     fig.savefig(OUT / "mapa_carteira.png", dpi=150, bbox_inches="tight", facecolor="white")
     plt.close(fig)
 
