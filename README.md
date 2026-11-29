@@ -1,5 +1,7 @@
 # 🔎 Due Diligence Socioambiental de Imóveis Rurais
 
+🇧🇷 Português · [🇺🇸 English](README.en.md)
+
 **Em linguagem simples:** antes de financiar, comprar, certificar ou comprar a produção de uma fazenda, bancos, investidores, desenvolvedores de projetos de carbono e traders precisam saber se ela tem problemas ambientais, fundiários ou sociais. Este projeto faz essa checagem de forma automática para uma carteira inteira: cruza o mapa de cada imóvel com 16 critérios oficiais e entrega um veredito com a conta explicada e os documentos a pedir.
 
 ## 🖥️ Demo interativa
